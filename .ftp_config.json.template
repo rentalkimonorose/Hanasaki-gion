@@ -1,0 +1,8 @@
+{
+  "host": "ftp.example.com",
+  "username": "your_ftp_username",
+  "password": "your_ftp_password",
+  "port": 21,
+  "remote_path": "/public_html",
+  "use_tls": false
+}
