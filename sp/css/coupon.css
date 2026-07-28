@@ -1,0 +1,54 @@
+@charset "utf-8";
+
+/* ==============================
+クーポンページレイアウト
+Date: 2014.04.17;
+================================= */
+
+body {
+	background: url(../img/bg_body.jpg) 0 0 repeat #e7ca86;
+	color: black;
+	font-family: Verdana, Roboto, "Droid Sans", "游ゴシック", YuGothic, "ヒラギノ角ゴ ProN W3", "Hiragino Kaku Gothic ProN", "メイリオ", Meiryo, sans-serif;
+	font-size: 14px;
+	line-height: 1.4;
+	text-align: center;
+	-webkit-text-size-adjust: none; /* フォントサイズ自動調整 */
+}
+header {
+	background: url(../img/bg_wood03.jpg) 0 0 repeat-x #312017;
+	background-size: 100px 45px;
+	color: white;
+	padding: 20px 15px;
+}
+h1 {
+	margin-bottom: 10px;
+}
+h2 {
+	font-size: 20px;
+}
+#main {
+	padding: 20px 15px;
+}
+p {
+	margin-bottom: 20px;
+}
+.note {
+	color: #900;
+	text-align: left;
+}
+#btn--back {
+	background-color: #900;
+	border-style: none;
+	border-radius: 5px;
+	color: white;
+	font-size: 14px;
+	margin-bottom: 20px;
+	padding: 10px 30px;
+}
+#copyright {
+	background: black;
+	color: white;
+	font-size: 12px;
+	line-height: 50px;
+	height: 50px;
+}

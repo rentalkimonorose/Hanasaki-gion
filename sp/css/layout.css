@@ -1,0 +1,543 @@
+@charset "utf-8";
+
+/* ==============================
+個別レイアウト
+Site Name: 祇園京料理花咲 スマホ用;
+Date: 2014.04.17;
+================================= */
+
+/* common
+--------------------------------- */
+/* margin */
+.mb0 {
+	margin-bottom: 0 !important;
+}
+.center {
+	text-align: center;
+}
+/* photo */
+.photo {
+	margin-bottom: 20px;
+}
+h2+.photo {
+	margin-top: -20px;
+}
+hr+.photo {
+	margin-top: -20px;
+}
+/* txt */
+.txt--big {
+	font-weight: bold;
+	font-size: 16px;
+	line-height: 2;
+}
+.txt--red {
+	color: #900;
+	font-weight: bold;
+	font-size: 16px;
+	line-height: 2;
+}
+/* btn */
+section .btn {
+	text-align: center;
+	padding-bottom: 20px;
+}
+/* tel */
+.tel02 {
+	font-size: 20px;
+}
+/* list: menu */
+.list--menu {
+	border-top: 1px solid rgba(51,34,25,.2);
+	margin-bottom: 20px;
+}
+.list--menu > * {
+	clear: both;
+}
+.list--menu+.photo {
+	margin-top: -20px;
+}
+.list--menu+hr {
+	margin-top: -20px;
+}
+.list--menu dl {
+	border-bottom: 1px solid rgba(51,34,25,.2);
+	clear: both;
+	overflow: hidden;
+	padding: 15px;
+}
+.list--menu dt {
+	float: left;
+	font-size: 16px;
+	font-weight: bold;
+	margin-right: -90px;
+	width: 100%;
+}
+.list--menu dd:nth-of-type(1) {
+	color: #900;
+	float: left;
+	font-size: 16px;
+	text-align: right;
+	width: 90px;
+}
+.list--menu dd:nth-of-type(2) {
+	clear: both;
+	padding-top: 5px;
+}
+/* list: guide */
+.list--guide {
+	border-top: 1px solid rgba(51,34,25,.2);
+	margin-bottom: 20px;
+}
+.list--guide+.photo {
+	margin-top: -20px;
+}
+.list--guide+hr {
+	margin-top: -20px;
+}
+.list--guide dl {
+	border-bottom: 1px solid rgba(51,34,25,.2);
+	clear: both;
+	overflow: hidden;
+	padding: 15px;
+}
+.list--guide dt {
+	background: url(../img/ico_ougi.png) 0 2px no-repeat;
+	background-size: 17px;
+	font-size: 16px;
+	font-weight: bold;
+	padding-left: 22px;
+	margin-bottom: 4px;
+}
+/* intro */
+.intro {
+	background: url(../img/bg_gion.jpg) center top repeat-x;
+	background-size: 640px 155px;
+}
+.title--intro {
+	font-size: 20px;
+	font-weight: bold;
+	text-align: center;
+	padding-top: 40px;
+	margin-bottom: 15px;
+}
+
+/* home
+--------------------------------- */
+#home hr {
+	margin: 0;
+}
+/* point */
+#home #point {
+	padding: 0;
+}
+#home #point h2 {
+	margin-bottom: 0;
+}
+#home .bnr--point {
+	background: url(../img/home/bg_point.jpg) 0 bottom repeat-x, url(../img/home/bg_green.jpg) 0 0 repeat;
+	background-size: 50px 1px, 50px 50px;
+	clear: both;
+	padding-bottom: 1px;
+	width: 100%;
+	height: 131px;
+}
+#home .bnr--point a {
+	box-sizing: border-box;
+	color: black;
+	display: block;
+	padding: 15px;
+	width: 100%;
+	height: 131px;
+}
+#home .bnr--point h3 {
+	font-size: 16px;
+	font-weight: bold;
+	margin-bottom: 5px;
+}
+#home .bnr--point p {
+	font-size: 13px;
+}
+#home .bnr--point .photo {
+	float: left;
+	margin: 0 10px 0 0;
+	width: 120px;
+}
+/* special */
+#home #special {
+	padding: 0;
+}
+#home #special h2 {
+	margin-bottom: 0;
+}
+#home .bnr--special {
+	background: url(../img/home/bg_special02.jpg) 0 bottom repeat-x, url(../img/home/bg_special.jpg) 55px 0 no-repeat;
+	background-size: 50px 1px, 75px 40px;
+	clear: both;
+	padding-bottom: 1px;
+	width: 100%;
+	height: 125px;
+}
+#home .bnr--special a {
+	color: black;
+	display: block;
+	width: 100%;
+	height: 125px;
+}
+#home .bnr--special h3 {
+	background: url(../img/home/ico_hishi.jpg) 0 16px no-repeat;
+	background-size: 23px 17px;
+	font-size: 16px;
+	font-weight: bold;
+	margin-left: 15px;
+	margin-bottom: 5px;
+	padding-top: 14px;
+	padding-left: 30px;
+}
+#home .bnr--special p {
+	font-size: 13px;
+	margin-left: 15px;
+}
+#home .bnr--special .photo {
+	float: right;
+	margin: 0;
+	width: 160px;
+}
+/* news */
+#home #news {
+	background: url(../img/home/bg_news.jpg) center top no-repeat;
+	background-size: cover;
+}
+#home #news .title--big {
+	padding-top: 25px;
+}
+#feed {
+	overflow: hidden;
+	margin: 0 auto;
+	width: 290px;
+}
+#feed span {
+	display: inline-block;
+	font-size: 11px;
+	width: 90px;
+}
+#feed li {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	margin-bottom: 5px;
+	width: 290px;
+}
+#feed a {
+	color: white;
+}
+/*#webshoten_feed_list {
+	overflow: hidden;
+	margin: 0 auto;
+	width: 290px;
+}
+#webshoten_feed_list span {
+	display: inline-block;
+	font-size: 11px;
+	width: 90px;
+}
+#webshoten_feed_list li {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	margin-bottom: 5px;
+	width: 290px;
+}
+#webshoten_feed_list a {
+	color: white;
+}*/
+/* news02 */
+#home #news02 {
+	padding: 20px 0 10px;
+}
+#home .bnr--news {
+	margin: 0 auto 10px;
+	width: 290px;
+	height: 80px;
+}
+#home .bnr--news a {
+	box-sizing: border-box;
+	color: black;
+	display: block;
+	padding: 13px 13px 0;
+	width: 290px;
+	height: 80px;
+}
+#home .bnr--news h3 {
+	font-size: 16px;
+	font-weight: bold;
+}
+#home .bnr--news p {
+	font-size: 13px;
+}
+#home #bnr--media {
+	background: url(../img/home/bg_news_media.jpg) 0 0 no-repeat;
+	background-size: 290px 80px;
+}
+#home #bnr--recruit {
+	background: url(../img/home/bg_news_recruit.jpg) 0 0 no-repeat;
+	background-size: 290px 80px;
+}
+#home #bnr--sightseeing {
+	background: url(../img/home/bg_news_sightseeing.jpg) 0 0 no-repeat;
+	background-size: 290px 80px;
+}
+
+/* kaiseki
+--------------------------------- */
+/* nav */
+.nav--content {
+	overflow: hidden;
+	text-align: center;
+}
+.nav--content--top {
+	background: url(../img/bg_gion.jpg) center top repeat-x;
+	background-size: 640px 155px;
+}
+.nav--content--btm {
+	background: url(../img/bg_body.jpg) center top repeat #e7ca86;
+	background-size: 100px;
+	padding-bottom: 20px;
+}
+.title--content {
+	font-size: 20px;
+	font-weight: bold;
+	line-height: 45px;
+	text-align: center;
+	padding-top: 40px;
+	margin-bottom: 5px;
+}
+.nav--content ul {
+	margin: 0 auto;
+	display: table;
+}
+.nav--content li {
+	float: left;
+	margin: 0 5px;
+}
+#kaiseki section:first-of-type,
+#lunch section:first-of-type,
+#dinner section:first-of-type,
+#party section:first-of-type,
+#drink section:first-of-type {
+	padding-top: 40px;
+}
+/* bg */
+#kaiseki section,
+#lunch section,
+#dinner section,
+#party section,
+#drink section,
+#english section {
+	background: url(../img/bg_cream.jpg) 0 0 repeat #f9f3e3;
+	background-size: 90px 150px;
+}
+/* kaiseki */
+#kaiseki .list--point {
+	display: table;
+	margin: 0 auto;
+	padding: 0 10px;
+}
+#kaiseki .list--point li {
+	list-style: none;
+	display: table-cell;
+	padding: 0 5px;
+}
+/* drink */
+#drink .list--menu dt {
+	margin-right: -130px;
+}
+#drink .list--menu dd:nth-of-type(1) {
+	width: 130px;
+}
+/* party */
+#freedrink .list--simple {
+	margin-right: 15px;
+}
+
+/* tennai
+--------------------------------- */
+#floormap {
+	margin: 40px 15px 20px 15px;
+}
+
+/* maiko
+--------------------------------- */
+.photo--difference {
+	margin: 20px 80px;
+}
+.title--q {
+	background: url(../img/ico_q.png) 0 0 no-repeat;
+	background-size: 45px;
+	font-size: 16px;
+	font-weight: bold;
+	margin: 0 15px 10px;
+	min-height: 35px;
+	padding-top: 10px;
+	padding-left: 60px;
+}
+#faq hr {
+	margin-top: 0;
+}
+#payment__flow {
+	border-bottom: 1px solid rgba(0,0,0,.2);
+	margin: 30px 15px;
+}
+#payment__flow dl {
+	border-top: 1px solid rgba(0,0,0,.2);
+	padding-top: 20px;
+	padding-bottom: 20px;
+}
+#payment__flow dt {
+	font-size: 16px;
+	font-weight: bold;
+	margin-bottom: 10px;
+}
+.secure {
+	margin-top: 10px;
+	font-size: 11px;
+}
+#square {
+	margin: 0 auto;
+	width: 290px;
+}
+#btn--square {
+	background: #990000;
+	box-shadow: 1px 1px 9px rgba(0,0,0,.2);
+	color: #ffffff;
+	cursor: pointer;
+	display: inline-block;
+	font-family: serif;
+	font-size: 16px;
+	transition: .3s;
+	border: 4px solid rgba(0,0,0,.2);
+	width: 290px;
+	height: 52px;
+}
+#btn--square:hover {
+	opacity: .3;
+}
+
+/* sister, access
+--------------------------------- */
+.btn--tel {
+	padding-top: 15px;
+}
+
+/* sightseeing
+--------------------------------- */
+#spotmap .photo {
+	padding: 0 15px;
+}
+
+/* recruit
+--------------------------------- */
+#recruit h2 {
+	font-size: 16px;
+}
+
+/* rules
+--------------------------------- */
+.length {
+	color: #900;
+}
+.sign {
+	font-weight: bold;
+	text-align: right;
+	margin-right: 15px;
+}
+table + .sign {
+	margin-top: 24px;
+}
+#rules table {
+	width: calc(100% - 30px);
+	margin: 0 15px;
+	font-size: 13px;
+}
+#rules tr {
+	border-top: 1px solid rgba(0,0,0,.2);
+}
+#rules tr:last-child {
+	border-bottom: 1px solid rgba(0,0,0,.2);
+}
+#rules th {
+	padding: 16px 16px 16px 0;
+	width: 72px;
+	text-align: left;
+}
+#rules td {
+	padding: 16px 0;
+	text-align: left;
+}
+
+/* english
+--------------------------------- */
+#english .intro {
+	background: url(../img/bg_gion.jpg) center top repeat-x;
+	background-size: 640px 155px;
+}
+#english .title--intro {
+	text-align: left;
+	padding: 40px 15px 0;
+}
+.title--d {
+	color: #777;
+	font-size: 16px;
+	font-weight: bold;
+	text-align: center;
+	margin-top: 20px;
+}
+/* 鱧バナー */
+.bnr--hamo a {
+	color: black;
+	margin-top: 20px;
+}
+#home .bnr--hamo {
+	background: url(../img/home/bg_green.jpg) 0 0 repeat;
+	background-size: 50px;
+}
+#home .bnr--hamo {
+	padding: 15px 15px 40px;
+}
+#home .bnr--hamo p {
+	padding-top: 20px;
+}
+#lunch .bnr--hamo,
+#dinner .bnr--hamo {
+	margin-top: -20px;
+}
+#lunch .bnr--hamo + .bnr--hamo,
+#dinner .bnr--hamo + .bnr--hamo {
+	margin-top: 40px;
+}
+#lunch .bnr--hamo p,
+#dinner .bnr--hamo p,
+#settai .bnr--hamo p {
+	padding: 20px 15px;
+}
+#settai .bnr--hamo {
+	padding-bottom: 20px;
+}
+/* 着物 */
+#engage-kimono .photo02 {
+	margin-top: -20px;
+}
+#engage-kimono .photo03 img {
+	width: 50%;
+}
+#engage-kimono h3 {
+	font-family: "ヒラギノ明朝 ProN W6", "HiraMinProN-W6", serif;
+	font-size: 16px;
+	margin-top: 30px;
+	margin-bottom: 20px;
+}
+#engage-kimono h4 {
+	font-family: "ヒラギノ明朝 ProN W6", "HiraMinProN-W6", serif;
+	font-size: 15px;
+	margin-bottom: 10px;
+}

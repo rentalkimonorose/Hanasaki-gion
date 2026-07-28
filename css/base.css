@@ -1,0 +1,604 @@
+@charset "utf-8";
+
+/* ==================================================================
+
+基本レイアウト
+Site Name: 祇園京料理花咲;
+Date: 2014.09.25;
+
+================================================================== */
+
+/* ---------------------------------------------------------
+	HTMLのベースセレクタ定義
+----------------------------------------------------------*/
+body {
+	background: black;
+	color: #241710;
+	font-family: Georgia, "ヒラギノ明朝 Pro W3", "Hiragino Mincho Pro", "HGS明朝E", "ＭＳ Ｐ明朝", serif;
+	font-size: 15px;
+	line-height: 1.8;
+	height: 100%;
+	-webkit-text-size-adjust: 100%;
+	position: relative;
+}
+
+
+/* ---------------------------------------------------------
+	リンク
+----------------------------------------------------------*/
+a,
+a:link,
+a:visited {
+	text-decoration: none;
+	color: #66451e;
+}
+
+/* リンク色変時 */
+a:hover,
+a:focus,
+a:active {
+	text-decoration: none;
+	color: #b20958;
+}
+
+
+/* ---------------------------------------------------------
+	回り込み定義・他
+----------------------------------------------------------*/
+.clear {
+	clear: both;
+}
+.clearfix {
+	width: 100%;
+}
+.clearfix:after {
+	content: "";
+	display: block;
+	clear: both;
+}
+.inner {
+	clear: both;
+	margin: 0 auto;
+	width: 1000px;
+}
+
+
+/* ---------------------------------------------------------
+	見出し・強調
+----------------------------------------------------------*/
+/* 見出し */
+h1 {
+	font-size: 0.8em;
+	position: absolute;
+	top: 50px;
+	left: 210px;
+	color: #FFF;
+}
+h2 {
+	text-align: center;
+	font-size: 2.1em;
+	margin-bottom: 30px;
+	text-shadow: 1px 1px 6px #4f2619;
+}
+h3 {
+	color: #e5d8b6;
+	font-size: 1.4em;
+	margin: 5px auto 0;
+	text-shadow: 1px 1px 6px #4f2619;
+}
+p.exp {
+	text-align: center;
+	margin-bottom: 20px;
+}
+p.exp_menu {
+	clear: both;
+}
+
+/* 強調 */
+strong {
+	font-weight: bold;
+}
+em {
+	font-weight: bold;
+	font-style: normal;
+}
+
+
+/* ---------------------------------------------------------
+	ヘッダー
+----------------------------------------------------------*/
+#header {
+	background: url(../img/bg_deco.jpg) center 0 repeat-x #000;
+	width: 100%;
+}
+#header .help {
+	width: 100%;
+	height: 15px;
+}
+#header .inner--help {
+	margin: 0 auto;
+	width: 1000px;
+}
+#header .lang {
+	font-size: 13px;
+	letter-spacing: .2em;
+	text-align: right;
+}
+#header .lang:before {
+	content: url("../img/list_lang.gif");
+	position: relative;
+	top: 4px;
+	right: 10px;
+}
+#header .lang a {
+	color: #e5d8b6;
+}
+#header .lang a:hover {
+	color: #b20958;
+}
+#header .inner {
+	height: 50px;
+	width: 1000px;
+	position: relative;
+
+}
+#header .tel {
+	position: absolute;
+	top: 10px;
+	right: 0;
+
+}
+#header .time {
+	position: absolute;
+	top: 15px;
+	right: 230px;
+	color: #fff;
+	font-size: 0.7em;
+}
+#header .logo_top {
+	position: absolute;
+	top: 5px;
+	left:0;
+}
+#header h1 {
+	position: absolute;
+	top: 15px;
+	left: 200px;
+}
+
+
+
+#keyvisual {
+	text-align: center;
+	width: 100%;
+	position:relative;
+}
+#keyvisual li{
+	position: absolute;
+	 top:0;
+	 left:0;
+}
+
+
+/* ---------------------------------------------------------
+	ナビゲーション（グローバル）
+----------------------------------------------------------*/
+#nav--global {
+	background: url(../img/bg_gnav.jpg) center 0 repeat-x;
+	width: 100%;
+	height: 156px;
+
+}
+#nav--global ul {
+	background: url(../img/bg_gnav_ul.jpg) center 0 no-repeat;
+	height: 156px;
+	margin: 0 auto;
+	width: 1000px;
+}
+#nav--global li {
+	float: left;
+	text-align: center;
+	list-style: none;
+}
+
+
+
+/* ---------------------------------------------------------
+	コンテンツ・メイン
+----------------------------------------------------------*/
+#main {
+	background:/* url(../img/bg_maintop.jpg) center 0 repeat-x,*/url(../img/bg_main.jpg) repeat;
+	clear: both;
+	overflow: hidden;
+	padding-bottom: 100px;
+	width: 100%;
+	padding-top: 80px;
+
+}
+.section {
+	clear: both;
+	overflow: hidden;
+	margin: 0 auto 80px;
+	width: 1000px;
+}
+.bg100 {
+		width: 100%;
+		clear: both;
+		background: url(../img/bg_lunchosusume.jpg) repeat #fff;
+		padding-bottom: 1px;
+
+}
+.bg100b {
+		width: 100%;
+		clear: both;
+		background: url(../img/bg_b.jpg) repeat #000;
+		padding-bottom: 1px;
+
+}
+
+/* テキスト */
+p.txt {
+	padding-bottom: 20px;
+}
+div.txt {
+	margin-bottom: 20px;
+}
+div.txt p {
+	padding-bottom: 20px;
+}
+
+
+/* バナー */
+.bnr {
+	margin-bottom: 10px;
+}
+
+/* リスト */
+.list {
+	margin-left: 25px;
+}
+
+/* テーブル */
+caption {
+	overflow: hidden;
+	position: absolute;
+	width: 0;
+	height: 0;
+}
+
+/* リンク時に半透明 */
+a .overimg{
+	background: none!important;
+}
+
+a:hover .overimg{
+	opacity: 0.5;
+	filter:alpha(opacity=50);
+	-ms-filter: "alpha( opacity=50 )";
+	background:none!important;
+	-webkit-transition: all 0.3s ease;
+	transition: all 0.3s ease;
+}
+
+a.overwhite{
+	background-color: #ffffff;
+	display:block;
+}
+
+a.overwhite:hover img{
+	cursor:pointer;
+	filter: alpha(opacity=60);        /* ie lt 8 */
+	-ms-filter: "alpha(opacity=60)";  /* ie 8 */
+	-moz-opacity:0.6;                 /* FF lt 1.5, Netscape */
+	-khtml-opacity: 0.6;              /* Safari 1.x */
+	opacity:0.6;
+	zoom:1;
+}
+
+/* ボックスシャドウ */
+.box {
+	/*
+	 box-shadow: 0 10px 5px -10px #4f2619;
+	 */
+}
+.box2 {
+	/*
+	 box-shadow: 0 0px 5px 0px #4f2619;
+	  */
+}
+.bg_w {
+	/*
+	text-align: center;
+	background-color:rgba(255,255,255,0.5);
+	box-shadow:rgba(0, 0, 0, 0.5) 0px 0px 5px 0px;
+-webkit-box-shadow:rgba(0, 0, 0, 0.5) 0px 0px 5px 0px;
+-moz-box-shadow:rgba(0, 0, 0, 0.5) 0px 0px 5px 0px;
+ */
+}
+/* テキストシャドウ */
+.textshadow {
+	text-shadow: 1px 1px 6px #4f2619;
+}
+
+/* 3列 */
+.area3 .content {
+	width: 320px;
+	float: left;
+	margin-right: 20px;
+}
+.area3 .content:nth-child(3n-1) {
+	width: 320px;
+	float: left;
+	margin-right: 0;
+}
+
+/* 2列 */
+.area2 .content {
+	width: 490px;
+	float: left;
+	margin-right: 20px;
+}
+.area2 .content:nth-child(2n+1) {
+	width: 490px;
+	float: left;
+	margin-right: 0;
+}
+/* 2:1  */
+.area21 {
+	width: 1010px;
+}
+.area21 .content {
+	width: 660px;
+	float: left;
+	margin-right: 5px;
+	margin-left: 20px;
+	overflow: hidden;
+	height: 800px;
+}
+.area21 .content:last-child {
+	width: 250px;
+	float: left;
+	margin-right: 0;
+	text-align: center;
+	overflow: hidden;
+	height: 800px;
+}
+
+span.tel a{
+	font-size: 1.8em;
+	color: #900;
+}
+
+
+/* ---------------------------------------------------------
+	bxslider
+----------------------------------------------------------*/
+.slidermenu ul.bxslider li img{
+	width: 660px;
+}
+.bx-pager img {
+	margin-bottom: 15px;
+	width: 124px;
+	margin-right: 10px;
+	float: left;
+}
+.bx-pager .thumb-edge img {
+	margin-bottom: 15px;
+	width: 124px;
+	margin-right: 0;
+	float: left;
+}
+span.price {
+	font-size: 1.6em;
+	color: #900;
+}
+.bx-pager a img {
+opacity: 0.5;
+filter: alpha(opacity=50);
+}
+.bx-pager a.active img {
+opacity: 1;
+filter: alpha(opacity=100);
+}
+
+
+/* ---------------------------------------------------------
+	フッター
+----------------------------------------------------------*/
+#footer {
+	background: url(../img/bg_footer.jpg) center top repeat-x;
+	clear: both;
+	width: 100%;
+	height: 324px;
+}
+
+/* ロゴ・電話・地図ボタン */
+.footer__info {
+	float: left;
+	padding-top: 50px;
+	width: 130px;
+}
+.footer__shopinfo .access {
+	margin-top: 20px;
+}
+
+/* タイトル・住所 */
+.footer__shopinfo {
+	float: left;
+	padding-top: 50px;
+	padding-right: 20px;
+	padding-bottom: 50px;
+	width: 440px;
+	color: #fff;
+}
+
+.footer__shopinfo h3 {
+	font-size: 1em;
+}
+
+
+/* 内部リンク */
+.footer__link {
+	float: right;
+	padding-top: 50px;
+	padding-bottom: 50px;
+	width: 410px;
+}
+.footer__link h3 {
+	font-weight: bold;
+}
+.footer__link .tel02 {
+	overflow: hidden;
+	position: absolute;
+	width: 0;
+	height: 0;
+}
+
+/* ナビゲーション（フッター） */
+#nav--footer {
+	margin-top: 20px;
+}
+#nav--footer > ul {
+	float: left;
+	margin-right: 10px;
+	width: 130px;
+}
+#nav--footer ul:last-child {
+	margin-right: 0;
+}
+#nav--footer li {
+	background: url(../img/icon_footer_list.jpg) 0 8px no-repeat;
+	list-style: none;
+	padding-left: 15px;
+}
+
+
+#nav--footer li a {
+	color: #FFF;
+	text-decoration: underline;
+}
+
+#nav--footer li a:hover,
+#nav--footer li a:focus,
+#nav--footer li a:active {
+	text-decoration: none;
+	color: #b20958;
+}
+
+/* 姉妹店 */
+#store__area {
+	background: url(../img/bg_store.jpg) center top repeat-x;
+	clear: both;
+	padding: 30px 0;
+	width: 100%;
+	height: 190px;
+}
+.inner__store {
+	margin: 0 auto;
+	width: 1000px;
+}
+.store {
+	float: left;
+	font-size: 14px;
+	line-height: 1.5;
+	width: 485px;
+}
+.store:first-child {
+	margin-right: 30px;
+}
+.store h4 {
+	font-weight: bold;
+}
+.store h4 span {
+	color: #9e2001;
+}
+.tel--s {
+	font-size: 17px;
+}
+.store .photo {
+	float: left;
+	margin-right: 20px;
+}
+.store .btn {
+	margin-top: 15px;
+}
+
+/* コピーライト */
+#copyright__area {
+	background: #000;
+	clear: both;
+	color: white;
+	width: 100%;
+	height: 75px;
+}
+#copyright {
+	background: #000;
+	font-size: 10px;
+	height: 75px;
+	letter-spacing: .2em;
+	text-align: center;
+	text-shadow: 0 1px 2px rgba(0,0,0,.2);
+	margin-top: 10px;
+}
+#copyright small a {
+	color: white;
+	text-decoration: none;
+}
+
+/* シェアボタン */
+.social-share {
+	position: relative;
+	top: 30px;
+	left: 50%;
+	margin-left: -500px;
+	width: 300px;
+	height: 21px;
+}
+.social-share ul {
+	overflow: hidden;
+	width: 300px;
+	height: 21px;
+}
+.social-share li {
+	float: left;
+	list-style: none;
+	vertical-align: top;
+}
+.social-share iframe {
+	margin: 0 !important;
+	padding: 0 !important;
+}
+.btn--facebook {
+	margin-top: -11px;
+	width: 118px !important;
+}
+.btn--twitter {
+	width: 105px !important;
+}
+.btn--gplusone {
+	width: 77px !important;
+}
+
+/* ---------------------------------------------------------
+	ページトップへ
+----------------------------------------------------------*/
+#pagetop {
+	position: fixed;
+	bottom: 50px;
+	right:0;
+}
+
+#koshitsuosusume {
+	position: fixed;
+	top: 800px;
+	left:0;
+}
+
+/* ---------------------------------------------------------
+	ネット予約ボタン
+----------------------------------------------------------*/
+#online {
+	position: fixed;
+	top: 80px;
+	right: 0;
+}

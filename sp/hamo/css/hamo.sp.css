@@ -1,0 +1,93 @@
+@charset "utf-8";
+
+/* ==============================
+hamo SP layout
+Site Name: hanasaki-gion;
+Date: 2016.06;
+================================= */
+
+/* component
+================================= */
+/* text
+----------------------------- */
+p.txt {
+	font-size: 26px;
+	margin-bottom: 50px;
+}
+div.txt {
+	font-size: 26px;
+	margin-bottom: 50px;
+}
+div.txt p {
+	font-size: 26px;
+	margin-bottom: 50px;
+}
+
+/* Layout
+================================= */
+.course__menu {
+	padding-bottom: 10px;
+}
+.course__menu dt {
+	font-size: 26px;
+}
+.course__menu dd {
+	font-size: 26px;
+}
+.course .txt--big {
+	font-size: 40px;
+}
+.course .price {
+	font-size: 44px;
+}
+/* info */
+#info .inner {
+	height: 1350px;
+}
+#info h2 {
+	position: absolute;
+	top: 600px;
+	left: 600px;
+}
+#info .txt {
+	position: absolute;
+	top: 125px;
+	right: 0;
+	width: 440px;
+}
+#info .photo {
+	position: absolute;
+	top: 125px;
+	left: -250px;
+}
+#info .photo02 {
+	position: absolute;
+	top: 600px;
+	right: -100px;
+}
+#info .photo03 {
+	position: absolute;
+	top: 750px;
+	left: 0;
+}
+
+/* footer
+----------------------------- */
+#footer {
+	background: url(../img/bg_footer.jpg) center center no-repeat;
+	background-size: cover;
+	padding: 30px 0 100px;
+}
+#footer h3,
+#footer address {
+	font-size: 24px;
+}
+#copyright {
+	font-size: 18px;
+}
+/* pagetop */
+#pagetop {
+	position: fixed;
+	bottom: 0;
+	right:0;
+}
