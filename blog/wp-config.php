@@ -47,14 +47,14 @@ define('DB_COLLATE', '');
  *
  * @since 2.6.0
  */
-define('AUTH_KEY',         '+~K@|@-y93C|[d|67:1p:GGuZUL-GK)A`L|`jNJN#:dg9D1X`%*4{VYDedaT,|lp');
-define('SECURE_AUTH_KEY',  'F|F}[JXU,=(weY|*[mY`h|CzbnSzo7yonn_To?Wk,_<YiBO6rJ~MUPYPQdtjEbH(');
-define('LOGGED_IN_KEY',    'r<C1$o zIq/!-|}zN~#;AC{%k=~]#|Av_;Yp)&1s/0b>3!h6Pfo<! =GgU.f#os6');
-define('NONCE_KEY',        'BZJp0`-3t4rzF_JT_>25->d|?k0g*m%5KAP}0#ak-A%qp.zq>z>OObDl+HTxnw6y');
-define('AUTH_SALT',        'z#]7*/1tIF&(P0lZmey!_f>O}C!:}OTF{!Y-q4c6dsJ*Q)?%jmWd?vZqfM8s*@z|');
-define('SECURE_AUTH_SALT', 'FEJmBm->9DwiF7V20O|XKu||p-%Pm-zW7GC|=H]ks|`~+II5v~B0Spp269s-VW^4');
-define('LOGGED_IN_SALT',   's=W=r7Pi2SzZ@Ef_5gd0/<HKWqmCjMrCgZ+j?(csP6If!g1V{z0jjManBJ*St6u-');
-define('NONCE_SALT',       'g61v|O-[%m?5$rK=-HT(B@1wC24zfn>#jM@G?iDM#S_K2a|D(hg*gp1n|F.-P~;F');
+define('AUTH_KEY',         'B_A5k$C,H+74w=:V|-n7l5%2H_2aBQx-WW@|(V!?/LUm5`{(,cvQ_:7Tj0w:D?VK');
+define('SECURE_AUTH_KEY',  'i];yvbSwXfi?/f^~hq8E+AQZN$8$Ue[Eee&KN|u7dLcW8`8Phuj8,UAbdnd-ZBUX');
+define('LOGGED_IN_KEY',    'XomZA~-^IlN2_[;!XzQW5[K6a]Df|:*vxUp&6?E$$QLG0[7DRa&G tXqRpT6&iL0');
+define('NONCE_KEY',        'qcU%3<w7$VF|dxbmfNa--9Rjjo_bEb+W@a<io7<A XF%IT,;J?$mc{-x={VD cs4');
+define('AUTH_SALT',        'yGukux[[foyGq<}>f;E}3|kStPJ|7caMq8S!kDKc(6;dTcMNoMaVKok<8)X$xGs^');
+define('SECURE_AUTH_SALT', 'BP(ET=[D$6#|583vPQsq-Y{vL-Pse#DDgkY151uNEE.>R6c;rL8iyH(-`.t;[97m');
+define('LOGGED_IN_SALT',   'K|U&sRTC}4z<zTIbT!D-%hTV6|B}Sv P4t^b?Nx1)AC+ef,pceN}3%D`^}H^#I.%');
+define('NONCE_SALT',       'P2FTr.7FrY y{e)Pd/&8Z/Z9de#AD||p;}^U2c|7Z=2zPVO%Tc/:Q7PKZRdI$)EU');
 
 /**#@-*/
 
@@ -73,6 +73,8 @@ $table_prefix  = 'hg_';
  * テーマおよびプラグインの開発者には、その開発環境においてこの WP_DEBUG を使用することを強く推奨します。
  */
 define('WP_DEBUG', false);
+define('WP_DEBUG_LOG', false);
+define('WP_DEBUG_DISPLAY', false);
 
 /* 編集が必要なのはここまでです ! WordPress でブログをお楽しみください。 */
 
@@ -87,8 +89,8 @@ if ( !defined('ABSPATH') )
 /** Sets up WordPress vars and included files. */
 require_once(ABSPATH . 'wp-settings.php');
 
-//全ての自動更新を無効化
-//define( 'AUTOMATIC_UPDATER_DISABLED', true );
+//WP本体のマイナーアップデート自動化
+define('WP_AUTO_UPDATE_CORE', 'minor');
 
 //管理画面からのファイル編集無効化
 //http://shared-blog.kddi-web.com/webinfo/211
